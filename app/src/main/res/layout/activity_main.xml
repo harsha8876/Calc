@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#1C1C1E">
+
+    <TextView
+        android:id="@+id/display"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1.5"
+        android:gravity="end|bottom"
+        android:padding="16dp"
+        android:textSize="48sp"
+        android:textColor="#FFFFFF"
+        android:background="#2C2C2E"
+        android:text="0" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+
+        <Button android:id="@+id/btnClear"
+            style="@style/CalcBtn"
+            android:layout_weight="2"
+            android:text="C"
+            android:backgroundTint="#FF453A" />
+
+        <Button android:id="@+id/btnDiv"
+            style="@style/CalcBtn"
+            android:layout_weight="1"
+            android:text="÷"
+            android:backgroundTint="#FF9F0A" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+
+        <Button android:id="@+id/btn7" style="@style/CalcBtn" android:layout_weight="1" android:text="7" />
+        <Button android:id="@+id/btn8" style="@style/CalcBtn" android:layout_weight="1" android:text="8" />
+        <Button android:id="@+id/btn9" style="@style/CalcBtn" android:layout_weight="1" android:text="9" />
+        <Button android:id="@+id/btnMul"
+            style="@style/CalcBtn"
+            android:layout_weight="1"
+            android:text="×"
+            android:backgroundTint="#FF9F0A" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+
+        <Button android:id="@+id/btn4" style="@style/CalcBtn" android:layout_weight="1" android:text="4" />
+        <Button android:id="@+id/btn5" style="@style/CalcBtn" android:layout_weight="1" android:text="5" />
+        <Button android:id="@+id/btn6" style="@style/CalcBtn" android:layout_weight="1" android:text="6" />
+        <Button android:id="@+id/btnSub"
+            style="@style/CalcBtn"
+            android:layout_weight="1"
+            android:text="−"
+            android:backgroundTint="#FF9F0A" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+
+        <Button android:id="@+id/btn1" style="@style/CalcBtn" android:layout_weight="1" android:text="1" />
+        <Button android:id="@+id/btn2" style="@style/CalcBtn" android:layout_weight="1" android:text="2" />
+        <Button android:id="@+id/btn3" style="@style/CalcBtn" android:layout_weight="1" android:text="3" />
+        <Button android:id="@+id/btnAdd"
+            style="@style/CalcBtn"
+            android:layout_weight="1"
+            android:text="+"
+            android:backgroundTint="#FF9F0A" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+
+        <Button android:id="@+id/btn0"
+            style="@style/CalcBtn"
+            android:layout_weight="2"
+            android:text="0" />
+        <Button android:id="@+id/btnDot" style="@style/CalcBtn" android:layout_weight="1" android:text="." />
+        <Button android:id="@+id/btnEquals"
+            style="@style/CalcBtn"
+            android:layout_weight="1"
+            android:text="="
+            android:backgroundTint="#30D158" />
+    </LinearLayout>
+
+</LinearLayout>
